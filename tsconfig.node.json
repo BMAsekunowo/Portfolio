@@ -2,12 +2,13 @@
   "compilerOptions": {
     "composite": true,
     "module": "ESNext",
-    "moduleResolution": "Node",
+    "moduleResolution": "bundler",
     "strict": true,
     "resolveJsonModule": true,
     "types": ["node"],
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true
+    ,"allowSyntheticDefaultImports": true
   },
   "include": ["vite.config.ts", "scripts"]
 }

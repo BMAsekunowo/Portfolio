@@ -86,7 +86,7 @@ const Contact = () => {
 
               <a
                 className="contact-chip"
-                href="https://bma-sekunowo.vercel.app"
+                href="https://bmasekunowo.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Portfolio"
@@ -94,7 +94,7 @@ const Contact = () => {
                 <span className="icon-circle">
                   <FiGlobe />
                 </span>
-                <span className="label">bma-sekunowo.vercel.app</span>
+                <span className="label">bmasekunowo.com</span>
               </a>
             </div>
           </motion.div>

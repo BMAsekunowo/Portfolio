@@ -75,7 +75,7 @@ const Header = () => {
         {/* ---------- Desktop Social Icons ---------- */}
         <div className="socials">
           <a
-            href="https://www.linkedin.com/"
+            href="https://www.linkedin.com/in/boluwatife-asekunowo-60956133a/"
             target="_blank"
             rel="noopener noreferrer"
             title="LinkedIn"

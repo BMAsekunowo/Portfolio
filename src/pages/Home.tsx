@@ -59,7 +59,7 @@ const Home = () => {
 
           <ScrollAnimation direction="up" delay={0.5}>
             <div className="home-socials">
-              <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener  ">
+              <a href="https://www.linkedin.com/in/boluwatife-asekunowo-60956133a/" aria-label="LinkedIn" target="_blank" rel="noopener  ">
                 <FiLinkedin />
               </a>
               <a

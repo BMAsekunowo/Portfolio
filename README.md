@@ -1,73 +1,132 @@
-# React + TypeScript + Vite
+# 🌐 Boluwatife Asekunowo — Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, fully responsive **personal portfolio website** built with **React (TypeScript)** and **Vite**.  
+It showcases my professional journey, featured projects, and contact information — crafted for **performance**, **accessibility**, and **visual precision**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
 
-## React Compiler
+| Category                | Technologies                                 |
+|-------------------------|----------------------------------------------|
+| **Frontend**            | React (TypeScript), Vite                     |
+| **Styling**             | CSS3, Styled-Components, Framer Motion       |
+| **Icons**               | React-Icons (Feather set)                    |
+| **Linting & Formatting**| ESLint, Prettier                             |
+| **Build Tool**          | Vite                                         |
+| **Package Manager**     | npm                                          |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧩 Project Structure
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```text
+src/
+├── assets/               # Images, videos, and favicons
+├── components/
+│   └── layout/           # Navbar & Footer components
+├── hooks/                # Custom React hooks (UseContact.tsx)
+├── pages/                # Home, About, Projects, Contact sections
+├── styles/               # CSS and styled-component themes
+├── utils/                # Reusable utility components & animations
+├── App.tsx               # Main application wrapper
+└── main.tsx              # Entry point for ReactDOM
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## ✨ Features
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- ⚡ **Vite + TypeScript** for fast builds and type safety  
+- 🎨 **Custom theme system** using `theme.ts` and global styles  
+- 🎥 **Framer Motion animations** via `ScrollAnimation.tsx`  
+- 🧠 **Modular architecture** with reusable layouts and utilities  
+- 📱 **Fully responsive design** with optimized breakpoints  
+- 📄 **Downloadable Resume** via `/public/resume.pdf`  
+- 🌙 **Clean UI/UX** and consistent gradient theme across sections  
+
+---
+
+## 🛠️ Getting Started
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/BMAsekunowo/portfolio.git
+cd portfolio
 ```
+
+### 2️⃣ Install dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Run the development server
+```bash
+npm run dev
+```
+> The app will start on **http://localhost:5173** by default.
+
+### 4️⃣ Build for production
+```bash
+npm run build
+```
+
+### 5️⃣ Preview production build
+```bash
+npm run preview
+```
+
+---
+
+## 📂 Deployment
+
+This project is ready to deploy on any modern static host:
+
+- **Vercel** (recommended — optimized for Vite)
+- **Hostinger**
+- **Netlify**
+- **GitHub Pages**
+- **Render**
+
+The compiled output in the `dist/` directory can be deployed directly.
+
+---
+
+## 🎨 Design System
+
+| Element         | Value      |
+|-----------------|-----------|
+| **Primary**     | `#0077ff` |
+| **Accent**      | `#00c2b8` |
+| **Surface**     | `#0b1224` |
+| **Text Main**   | `#e6edf3` |
+| **Text Muted**  | `#9da3af` |
+
+**Fonts**
+- Headings — `Sora`
+- Body — `DM Sans`
+
+---
+
+## 👨🏽‍💻 Author
+
+**Boluwatife Asekunowo**  
+Full Stack Developer | Accountant | Data-Driven Business Strategist  
+
+- 🌐 [Portfolio Website](https:www.bmasekunowo.com/)  
+- 💼 [LinkedIn](https://www.linkedin.com/in/boluwatife-asekunowo-60956133a/)  
+- 🧠 [GitHub](https://github.com/BMAsekunowo)  
+- 📧 [Email Me](mailto:bm.asekunowo@gmail.com)
+
+---
+
+## 📝 License
+
+MIT License © 2025 **Boluwatife Asekunowo**
+
+---
+
+## ⭐ Acknowledgments
+
+Thanks to open-source tools like **Vite**, **React**, and **Framer Motion**  
+for enabling this smooth, high-performance setup.
