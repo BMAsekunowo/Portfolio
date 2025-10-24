@@ -1,0 +1,163 @@
+/* =========================================
+   FOOTER
+========================================= */
+.footer {
+  background: linear-gradient(180deg, #081021 0%, #060d1a 90%);
+  border-top: 1px solid #1b2235;
+  text-align: center;
+  padding: 1.75rem 0;
+  color: #9da3af;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.3px;
+  position: relative;
+  overflow: hidden;
+  z-index: 5;
+}
+
+/* ---------- Accent Glow Line ---------- */
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #00c2b8 50%, transparent);
+  opacity: 0.25;
+  filter: blur(1px);
+}
+
+/* ---------- Footer Text ---------- */
+.footer p {
+  margin: 0;
+  color: #9da3af;
+  transition: color 0.35s ease, text-shadow 0.35s ease;
+}
+
+.footer p:hover {
+  color: #00c2b8;
+  text-shadow: 0 0 8px rgba(0, 194, 184, 0.3);
+  cursor: default;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* Mid-Desktop (1025px–1499px) */
+@media (min-width: 1025px) and (max-width: 1499px) {
+  .footer {
+    padding: 1.6rem 0;
+    font-size: 0.93rem;
+  }
+
+  .footer::before {
+    width: 55%;
+  }
+}
+
+/* Tablet (≤1024px) */
+@media (max-width: 1024px) {
+  .footer {
+    padding: 1.5rem 0;
+    font-size: 0.9rem;
+    letter-spacing: 0.25px;
+  }
+
+  .footer::before {
+    width: 65%;
+  }
+
+  .footer-socials {
+    gap: 10px;
+  }
+
+  .footer-socials a {
+    width: 38px;
+    height: 38px;
+  }
+}
+
+/* Small Tablet / Large Mobile (≤768px) */
+@media (max-width: 768px) {
+  .footer {
+    padding: 1.4rem 0;
+    font-size: 0.88rem;
+  }
+
+  .footer::before {
+    width: 70%;
+  }
+
+  .footer-socials a {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+/* Small Mobile (≤480px) */
+@media (max-width: 480px) {
+  .footer {
+    padding: 1.3rem 0;
+    font-size: 0.85rem;
+    letter-spacing: 0.25px;
+  }
+
+  .footer::before {
+    width: 75%;
+    opacity: 0.3;
+  }
+
+  .footer-socials {
+    margin-top: 0.9rem;
+    gap: 8px;
+  }
+
+  .footer-socials a {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* Older iPhones (≤375px) */
+@media (max-width: 375px) {
+  .footer {
+    padding: 1.1rem 0;
+    font-size: 0.8rem;
+  }
+
+  .footer::before {
+    width: 80%;
+    height: 1.5px;
+  }
+
+  .footer-socials a {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* Extra Small Screens (≤320px) */
+@media (max-width: 320px) {
+  .footer {
+    padding: 1rem 0;
+    font-size: 0.78rem;
+  }
+
+  .footer::before {
+    width: 85%;
+    height: 1.5px;
+  }
+
+  .footer-socials a {
+    width: 30px;
+    height: 30px;
+  }
+
+  .footer,
+  .footer-socials {
+    min-width: 0;
+  }
+}
